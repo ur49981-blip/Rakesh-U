@@ -1,0 +1,105 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RAKESH U — Student Portfolio</title>
+  <style>
+    :root{--bg:#f6f8fb;--card:#ffffff;--accent:#2563eb;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;background:var(--bg);color:#111}
+    .container{max-width:900px;margin:36px auto;padding:24px}
+    .card{background:var(--card);border-radius:16px;box-shadow:0 6px 18px rgba(16,24,40,0.06);overflow:hidden}
+    header{display:flex;gap:20px;align-items:center;padding:28px}
+    .avatar{width:140px;height:140px;border-radius:16px;flex:0 0 140px;object-fit:cover;background:linear-gradient(135deg,#eaf2ff,#f3f9ff)}
+    .head-info h1{margin:0;font-size:26px}
+    .head-info p{margin:6px 0;color:var(--muted)}
+    .contact{margin-top:12px;display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-block;padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:600}
+    .btn-mail{background:#e8f0ff;color:var(--accent)}
+    .btn-call{background:#f0f9ff;color:#0b5b86}main{display:grid;grid-template-columns:1fr 320px;gap:22px;padding:24px 28px 32px}
+.section{background:transparent;padding:0}
+h2{font-size:18px;margin:0 0 12px}
+.about{line-height:1.6;color:#111}
+.card-side{background:#fbfdff;padding:18px;border-radius:12px}
+.list{margin:0;padding:0;list-style:none}
+.list li{padding:8px 0;border-bottom:1px dashed #eef2ff}
+.skill{display:flex;justify-content:space-between;align-items:center}
+footer{padding:18px 28px;background:linear-gradient(180deg,rgba(37,99,235,0.05),transparent);border-top:1px solid rgba(37,99,235,0.04);border-bottom-left-radius:12px;border-bottom-right-radius:12px}
+
+@media (max-width:880px){main{grid-template-columns:1fr;}
+  header{flex-direction:row}
+  .avatar{width:112px;height:112px}
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <header>
+        <!-- Replace 'profile.jpg' with your actual photo file (same folder) or use an URL -->
+        <img class="avatar" src="https://uploads.onecompiler.io/43uzr9m28/43vktk2vv/1000033307.jpg" alt="RAKESH U — Profile Photo" onerror="this.style.filter='grayscale(1)'; this.alt='Profile photo (add profile.jpg in same folder)';" />
+        <div class="head-info">
+          <h1>RAKESH U</h1>
+          <p style="color:var(--muted);">Student</p>
+          <div class="contact">
+            <a class="btn btn-call" href="tel:+918637462351">📞 +91 8637462351</a>
+            <a class="btn btn-mail" href="mailto:ur49981@gmail.com">✉️ ur49981@gmail.com</a>
+          </div>
+        </div>
+      </header><main>
+    <section class="section">
+      <h2>About</h2>
+      <p class="about">Hello — I'm Rakesh, a motivated student eager to learn and grow. This portfolio highlights my contact details, skills and education. Replace this text with a short bio about your interests, projects, or goals.</p>
+
+      <h2 style="margin-top:18px">Education</h2>
+      <ul class="list">
+        <li>
+          <strong>School / College name</strong><br/>
+          <small class="muted">Year — Degree / Stream</small>
+        </li>
+      </ul>
+
+      <h2 style="margin-top:18px">Projects & Experience</h2>
+      <ul class="list">
+        <li>
+          <strong>Project or Role title</strong>
+          <div style="color:var(--muted);font-size:13px">Short description of what you did and results.</div>
+        </li>
+      </ul>
+    </section>
+
+    <aside class="card-side">
+      <div style="margin-bottom:14px">
+        <h2>Skills</h2>
+        <ul class="list">
+          <li class="skill"><span>Communication</span><span>Intermediate</span></li>
+          <li class="skill"><span>Computer / Software</span><span>Beginner</span></li>
+          <li class="skill"><span>Languages</span><span>English / [Your language]</span></li>
+        </ul>
+      </div>
+
+      <div style="margin-top:12px">
+        <h2>Quick Info</h2>
+        <ul class="list">
+          <li>Mobile: +91 8637462351</li>
+          <li>Email: ur49981@gmail.com</li>
+          <li>Location: [City, State — optional]</li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer>
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div>Made by <strong>RAKESH U</strong></div>
+      <div style="color:var(--muted);font-size:13px">Tip: open this file in a browser. To change the photo, replace <code>profile.jpg</code> with your image file in the same folder or edit the <code>&lt;img src&gt;</code>.</div>
+    </div>
+  </footer>
+</div>
+
+  </div>
+</body>
+</html>
